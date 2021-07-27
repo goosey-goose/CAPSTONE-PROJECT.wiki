@@ -1,1 +1,1 @@
-<a data-flickr-embed="true" href="https://www.flickr.com/photos/193354503@N08/51338945321/in/dateposted-public/" title="Bug Tracker"><img src="https://live.staticflickr.com/65535/51338945321_285b3cf698_b.jpg" width="1024" height="518" alt="Bug Tracker"></a>
+<a data-flickr-embed="true" href="https://www.flickr.com/photos/193354503@N08/51339349081/in/dateposted-public/" title="Bug Tracker (1)"><img src="https://live.staticflickr.com/65535/51339349081_67c1c93018_b.jpg" width="1024" height="546" alt="Bug Tracker (1)"></a>
