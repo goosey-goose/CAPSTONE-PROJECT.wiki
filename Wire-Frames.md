@@ -1,0 +1,1 @@
+<a data-flickr-embed="true" href="https://www.flickr.com/photos/193354503@N08/51339152321/in/dateposted-public/" title="Screenshot 2021-07-27 104808"><img src="https://live.staticflickr.com/65535/51339152321_3156d98d43_c.jpg" width="800" height="417" alt="Screenshot 2021-07-27 104808"></a>
