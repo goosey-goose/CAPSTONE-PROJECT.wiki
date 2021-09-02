@@ -5,6 +5,7 @@ WatchIt, a Jira issue tracker clone, is a bug tracker application that allows us
 ### Create, Read, Update, and Delete Bug Tickets
 - Logged in users can create bug tickets
    - the user can click a button which will pop up a modal form to create a bug ticket; the user must assign their ticket to an existing group.  The user can optionally assign their ticket to an existing assignee
+   - bug tickets marked with a short green vertical bar on the right-hand side indicate tickets that that logged in user has created themselves.
 - Logged in users can update any bug tickets
    - the user can click on an existing bug ticket which will pop up a modal to allow them to update that ticket
 - Logged in users can delete only their own bug tickets
